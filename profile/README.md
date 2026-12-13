@@ -2,7 +2,7 @@
 
 A global community network, born in Italy in 2020, with about 3,200 receivers: they send us
 their data directly, ADS-B and our own multilateration (MLAT), open and unfiltered.
-A free live map, a REST API and an MCP server for AI assistants.
+A free live map, a REST API, a command line for AI coding agents and an MCP server for AI assistants.
 
 ## For people building products
 
@@ -19,9 +19,18 @@ curl -H "X-Api-Key: $FLYITALYADSB_KEY" \
   https://api.flyitalyadsb.com/v2/lat/40.64/lon/-73.78/dist/50
 ```
 
+Building with a coding agent? Install the command line and ask in plain words; the agent logs in
+by email, without the key going through the chat:
+
+```text
+/plugin install flyitalyadsb --marketplace flyitalyadsb/adsb-api   # Claude Code
+npx skills add flyitalyadsb/adsb-api                               # Codex, Gemini CLI, Cursor and others
+```
+
 [Free API key](https://flyitalyadsb.com/data/api/?utm_source=github&utm_campaign=org-profile#api-key) ·
 [Docs](https://flyitalyadsb.com/data/api/docs/?utm_source=github&utm_campaign=org-profile) ·
 [OpenAPI 3.1](https://flyitalyadsb.com/openapi.json) ·
+[CLI for coding agents](https://flyitalyadsb.com/data/api/docs/cli/?utm_source=github&utm_campaign=org-profile) ·
 [MCP server](https://flyitalyadsb.com/data/mcp/?utm_source=github&utm_campaign=org-profile) ·
 [Examples in curl, Python, Node.js and ESP32](https://github.com/flyitalyadsb/adsb-api)
 
@@ -73,7 +82,7 @@ Run by Nesso Labs S.r.l., Brescia, Italy.
 <summary>In italiano</summary>
 
 Rete community globale, nata in Italia nel 2020, con circa 3.200 ricevitori: ci mandano i
-dati direttamente, ADS-B e la nostra multilaterazione (MLAT), aperti e non filtrati. Mappa live gratuita, API REST e server MCP per gli assistenti AI.
+dati direttamente, ADS-B e la nostra multilaterazione (MLAT), aperti e non filtrati. Mappa live gratuita, API REST, una riga di comando per gli agenti di codice e server MCP per gli assistenti AI.
 
 **Per chi costruisce prodotti.** Posizioni di circa 11.000 aerei, aggiornate ogni mezzo secondo,
 per qualsiasi punto della Terra; militari, PIA e LADD compresi. L'API si può usare in un
