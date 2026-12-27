@@ -1,6 +1,6 @@
 # FlyItalyADSB
 
-A global community network, born in Italy in 2020, with about 3,200 receivers: they send us
+A global network, born in Italy in 2020, with about 3,200 receivers: they send us
 their data directly, ADS-B and our own multilateration (MLAT), open and unfiltered.
 A free live map, a REST API, a command line for AI coding agents and an MCP server for AI assistants.
 
@@ -81,7 +81,7 @@ Run by Nesso Labs S.r.l., Brescia, Italy.
 <details>
 <summary>In italiano</summary>
 
-Rete community globale, nata in Italia nel 2020, con circa 3.200 ricevitori: ci mandano i
+Rete globale, nata in Italia nel 2020, con circa 3.200 ricevitori: ci mandano i
 dati direttamente, ADS-B e la nostra multilaterazione (MLAT), aperti e non filtrati. Mappa live gratuita, API REST, una riga di comando per gli agenti di codice e server MCP per gli assistenti AI.
 
 **Per chi costruisce prodotti.** Posizioni di circa 11.000 aerei, aggiornate ogni mezzo secondo,
