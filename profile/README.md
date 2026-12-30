@@ -11,7 +11,7 @@ A free live map, a REST API, a command line for AI coding agents and an MCP serv
 - You can use the API in a product you sell on every plan, Free included, with one
   attribution line (CC BY-SA 4.0).
 - Free and Starter cover your area (500 and 1,000 km). **Pro: the whole world in one
-  request, €49 a month.**
+  request, €79 a month.**
 - Over the limits you get a 429 or 403, never an extra charge.
 
 ```bash
@@ -88,7 +88,7 @@ dati direttamente, ADS-B e la nostra multilaterazione (MLAT), aperti e non filtr
 per qualsiasi punto della Terra; militari, PIA e LADD compresi. L'API si può usare in un
 prodotto che vendi con ogni piano, Free compreso, con una riga di attribuzione (CC BY-SA 4.0).
 Free e Starter coprono la tua zona (500 e 1.000 km); **Pro: il mondo intero in una
-richiesta, €49 al mese.** Oltre i limiti ricevi un 429 o un 403, mai costi extra.
+richiesta, €79 al mese.** Oltre i limiti ricevi un 429 o un 403, mai costi extra.
 [Chiave gratuita e documentazione](https://flyitalyadsb.com/it/dati/api/?utm_source=github&utm_campaign=org-profile).
 
 **Il nostro server MLAT, open source.** [mlat-ng](https://github.com/flyitalyadsb/mlat-ng) è il
